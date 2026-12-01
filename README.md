@@ -25,6 +25,7 @@ Linux was practised on **Ubuntu 24.04 (WSL)**; Windows labs run on **Hyper-V** o
 | Week | Topic | Notes |
 |---|---|---|
 | 9 | RAID, Storage Spaces mirror + disk-failure drill, PowerShell reports, NAS vs SAN, iSCSI | [week9.md](week9.md) |
+| 10 | Advanced Hyper-V: checkpoints done right, export/import, templates (Sysprep, differencing disks), Dynamic Memory | [week10.md](week10.md) |
 
 ## 🛠️ Skills
 **Linux**
