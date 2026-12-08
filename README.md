@@ -21,11 +21,12 @@ Linux was practised on **Ubuntu 24.04 (WSL)**; Windows labs run on **Hyper-V** o
 | 7 | DHCP, DNS records & troubleshooting (real disk-full incident) | [week7.md](week7.md) |
 | 8 | Bulk users from CSV, AD Recycle Bin, Windows Server Backup + Month 2 project | [week8.md](week8.md) |
 
-## 🔄 Month 3 – Virtualization & Storage (in progress)
+## ✅ Month 3 – Virtualization & Storage (completed)
 | Week | Topic | Notes |
 |---|---|---|
 | 9 | RAID, Storage Spaces mirror + disk-failure drill, PowerShell reports, NAS vs SAN, iSCSI | [week9.md](week9.md) |
 | 10 | Advanced Hyper-V: checkpoints done right, export/import, templates (Sysprep, differencing disks), Dynamic Memory | [week10.md](week10.md) |
+| 11 | 🏆 Month 3 project: Projects share on the mirror (PowerShell), automatic nightly backup (Task Scheduler), 2 failure tests, RPO, runbook | [week11.md](week11.md) |
 
 ## 🛠️ Skills
 **Linux**
@@ -51,7 +52,7 @@ Linux was practised on **Ubuntu 24.04 (WSL)**; Windows labs run on **Hyper-V** o
 ## 🗺️ Roadmap
 - [x] Month 1 – Linux
 - [x] Month 2 – Windows Server & Active Directory
-- [ ] Month 3 – Virtualization & Storage (in progress)
+- [x] Month 3 – Virtualization & Storage
 - [ ] Month 4 – AWS
 - [ ] Month 5 – Bash & Ansible automation
 - [ ] Month 6 – Portfolio & job hunt
